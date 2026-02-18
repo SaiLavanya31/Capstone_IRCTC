@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="110.913" tests="5" skipped="0" failures="0" errors="0">
+<testcase classname="Departure Late first" name="Check the departure train list - #1.1" time="21.984">
+<system-out><![CDATA[
+Given the user is on the irctc home page for booking Ticket.................passed
+When the user enter "Cuddapah" as the Departure station.....................passed
+When the user enter "Secunderabad" as the Arrival station...................passed
+When the user select "2024-10-31" as the date...............................passed
+When the user click the search button.......................................passed
+When the user click on Sort By Duration.....................................passed
+Then Display All the Elements in the Sort By Duration.......................passed
+When user clicks on Departure Late First....................................passed
+Then the train list is dispalyed............................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Home Page" name="Check labels on the IRCTC Home Page" time="19.556">
+<system-out><![CDATA[
+Given the user is on the IRCTC Home page....................................passed
+When the label for the Departure Station field should be "<departureLabel>".passed
+When the label for the Arrival Station field should be "<arrivalLabel>".....passed
+When the label for the All Classes field should be "<availableclassLabel>"..passed
+When the label for the General field should be "<generalLabel>".............passed
+Then display all the feilds.................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Modification" name="Modifaction in the results - #1.1" time="23.546">
+<system-out><![CDATA[
+Given the user is on the IRCTC home page for booking ticket.................passed
+When the user enter "Cuddapah" as the Departure Station.....................passed
+When the user enter "Secunderabad" as the Arrival Station...................passed
+When the user select "2024-10-31" as the Date...............................passed
+When the user click the Search button.......................................passed
+When user click on All Classes..............................................passed
+When user click on the Modify Search........................................passed
+Then display the modification results.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Search Trains on IRCTC" name="Search for trains from Valid &quot;&lt;From&gt;&quot; to &quot;&lt;To&gt;&quot; on &quot;&lt;Date&gt;&quot; - #1.1: Search for trains from Valid &quot;Narasapur&quot; to &quot;Secunderabad&quot; on &quot;2024-10-16&quot;" time="19.534">
+<system-out><![CDATA[
+Given The user is on the irctc home page for Booking Ticket.................passed
+When The user enters "Narasapur" as the departure station...................passed
+When The user enters "Secunderabad" as the arrival station..................passed
+When The user selects "2024-10-16" as the date..............................passed
+When The user click on the search...........................................passed
+Then validate search page...................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Search Trains on IRCTC" name="Search for trains from Invalid &quot;&lt;From&gt;&quot; to &quot;&lt;To&gt;&quot; on &quot;&lt;Date&gt;&quot; - #1.1: Search for trains from Invalid &quot;Narasapur&quot; to &quot;New Delhi&quot; on &quot;2024-10-16&quot;" time="24.42">
+<system-out><![CDATA[
+Given The user is on the irctc home page for Booking Ticket.................passed
+When The user enters "Narasapur" as the departure station...................passed
+When The user enters "New Delhi" as the arrival station.....................passed
+When The user selects "2024-10-16" as the date..............................passed
+When The user clicks the search button......................................passed
+]]></system-out>
+</testcase>
+</testsuite>

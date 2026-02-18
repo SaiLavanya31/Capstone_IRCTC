@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="6.37" tests="6" skipped="0" failures="0" errors="0">
+<testcase classname="Reqres in API testing" name="Get all users" time="3.194">
+<system-out><![CDATA[
+Given I have a base URI of "https://reqres.in"..............................passed
+When I send a GET request to "/api/users?page=2"............................passed
+Then the response status code should be 200.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Reqres in API testing" name="Get One user" time="0.152">
+<system-out><![CDATA[
+Given I have a base URI of "https://reqres.in"..............................passed
+When I send a GET request to "/api/users/2".................................passed
+Then the response status code should be 200.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Reqres in API testing" name="Create Post - #1.1" time="0.474">
+<system-out><![CDATA[
+Given I have a base URI of "https://reqres.in"..............................passed
+When I send a POST request to "/api/users" with body as "{ \"name\": \"morpheus\", \"job\": \"leader\"}".passed
+Then the response time less than 5000.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Reqres in API testing" name="Update post - #1.1" time="0.421">
+<system-out><![CDATA[
+Given I have a base URI of "https://reqres.in"..............................passed
+When I send a PUT request to "/api/users/2" with body as "{ \"name\": \"morpheus\", \"job\": \"zion resident\"}".passed
+Then the response time less than 5000.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Reqres in API testing" name="Partially Update a post - #1.1" time="0.425">
+<system-out><![CDATA[
+Given I have a base URI of "https://reqres.in"..............................passed
+When I send a PATCH request to "/api/users/2" with body as "{ \"name\": \"morpheus\", \"job\": \"zion resident\"}".passed
+Then the response time less than 5000.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Reqres in API testing" name="Delete a post" time="0.144">
+<system-out><![CDATA[
+Given I have a base URI of "https://reqres.in"..............................passed
+When I send a DELETE request to "/api/users/2"..............................passed
+Then the response status code should be 200.................................passed
+]]></system-out>
+</testcase>
+</testsuite>
